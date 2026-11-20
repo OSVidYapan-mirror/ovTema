@@ -12,7 +12,7 @@ anchors.right:true
 color:"#00000000"
 implicitHeight:50
 Image {
-source: "Quickshell/Çubuk.png"
+source: "Çubuk.png"
 anchors.centerIn :parent
 }
 
@@ -23,7 +23,7 @@ anchors.centerIn:parent
 
 Button {
 background: Image {
-source: "Quickshell/Dur.png"
+source: "Dur.png"
 anchors.centerIn:parent
 }
 onClicked: kapat.show()
@@ -31,7 +31,7 @@ onClicked: kapat.show()
 
 Button {
 background: Image {
-source: "Quickshell/Başlat.png"
+source: "Başlat.png"
 anchors.centerIn:parent
 }
 onClicked: Quickshell.execDetached("nwg-drawer");
@@ -39,7 +39,7 @@ onClicked: Quickshell.execDetached("nwg-drawer");
 
 Button {
 background: Image {
-source: "Quickshell/bluetooth.png"
+source: "bluetooth.png"
 anchors.centerIn:parent
 }
 onClicked: Quickshell.execDetached("blueman-manager");
@@ -47,17 +47,15 @@ onClicked: Quickshell.execDetached("blueman-manager");
 
 Button {
 background: Image {
-source: "Quickshell/speaker.png"
-sourceSize.height: 45
+source: "Hoparlör.png"
 anchors.centerIn:parent
 }
-onClicked: Quickshell.execDetached("pwvucontrol");
+onClicked: Quickshell.execDetached("pavucontrol");
 }
 
 Button {
 background: Image {
-source: "Quickshell/network.png"
-sourceSize.height:45
+source: "Ağ.png"
 anchors.centerIn:parent
 }
 onClicked: Quickshell.execDetached("nmrs-gui");
@@ -65,22 +63,20 @@ onClicked: Quickshell.execDetached("nmrs-gui");
 
 Button {
 background: Image {
-source: "Quickshell/battery.png"
-sourceSize.height:45
+source: "Pil.png"
 anchors.centerIn:parent
 }
 Text {
-color: "#ffffff"
+color: "#000000"
 text: "%"+ (UPower.displayDevice.percentage * 100).toFixed(0)
-anchors.bottom:parent.bottom
-anchors.horizontalCenter:parent.horizontalCenter
+anchors.centerIn:parent
 }
 onClicked: Quickshell.execDetached("lxqt-config-powermanagement")
 }
 
 Rectangle {
 Image {
-source: "Quickshell/Saat.png"
+source: "Saat.png"
 anchors.centerIn:parent
 }
 Text {
@@ -127,7 +123,7 @@ stdout:StdioCollector {onStreamFinished: ay.text = this.text}
 Button {
 anchors.right:parent.right
 background:Image {
-source: "Quickshell/Linux.png"
+source: "Linux.png"
 anchors.centerIn:parent
 }
 Text {
@@ -159,7 +155,7 @@ anchors.centerIn:parent
 
 Button {
 background: Image {
-source: "Quickshell/Kapat.png"
+source: "Kapat.png"
 anchors.centerIn:parent
 }
 Text {
@@ -168,12 +164,12 @@ color: "#ffffff"
 anchors.horizontalCenter:parent.horizontalCenter
 anchors.bottom:parent.bottom
 }
-onClicked: Quickshell.execDetached("poweroff");
+onClicked: Quickshell.execDetached("kapat");
 }
 
 Button {
 background: Image {
-source: "Quickshell/Yeniden-Başlat.png"
+source: "Yeniden-Başlat.png"
 anchors.centerIn:parent
 }
 Text {
@@ -182,12 +178,12 @@ color: "#ffffff"
 anchors.horizontalCenter:parent.horizontalCenter
 anchors.bottom:parent.bottom
 }
-onClicked: Quickshell.execDetached("reboot");
+onClicked: Quickshell.execDetached("ybaşlat");
 }
 
 Button {
 background: Image {
-source: "Quickshell/EFI-Başlat.png"
+source: "EFI-Başlat.png"
 anchors.centerIn:parent
 }
 Text {
@@ -196,12 +192,12 @@ color: "#ffffff"
 anchors.horizontalCenter:parent.horizontalCenter
 anchors.bottom:parent.bottom
 }
-onClicked: Quickshell.execDetached("efibaslat");
+onClicked: Quickshell.execDetached("efibaşlat");
 }
 
 Button {
 background: Image {
-source: "Quickshell/Uyku.png"
+source: "Uyku.png"
 anchors.centerIn:parent
 }
 Text {
@@ -210,12 +206,12 @@ color: "#ffffff"
 anchors.horizontalCenter:parent.horizontalCenter
 anchors.bottom:parent.bottom
 }
-onClicked: Quickshell.execDetached("suspend");
+onClicked: Quickshell.execDetached("uyu");
 }
 
 Button {
 background: Image {
-source: "Quickshell/Çık.png"
+source: "Çık.png"
 anchors.centerIn:parent
 }
 Text {
