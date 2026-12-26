@@ -3975,9 +3975,9 @@ windowcontrols button.close, windowcontrols button.maximize, windowcontrols butt
     border: none;
     box-shadow: none;
     color: transparent; }
-windowcontrols button.close ,windowcontrols button.close:hover, windowcontrols button.close:active {background-image: -gtk-scaled(url("../assets/close.png"));}
-windowcontrols button.maximize,windowcontrols button.maximize:hover, windowcontrols button.maximize:active {background-image: -gtk-scaled(url("../assets/maximize.png"));}
-windowcontrols button.minimize,windowcontrols button.minimize:hover, windowcontrols button.minimize:active {background-image: -gtk-scaled(url("../assets/min.png")); }
+windowcontrols button.close ,windowcontrols button.close:hover, windowcontrols button.close:active {background-image: -gtk-scaled(url("../assets/kapat.png"));}
+windowcontrols button.maximize,windowcontrols button.maximize:hover, windowcontrols button.maximize:active {background-image: -gtk-scaled(url("../assets/büyüt.png"));}
+windowcontrols button.minimize,windowcontrols button.minimize:hover, windowcontrols button.minimize:active {background-image: -gtk-scaled(url("../assets/gizle.png")); }
 
 headerbar.selection-mode button.titlebutton,
 .titlebar.selection-mode button.titlebutton {

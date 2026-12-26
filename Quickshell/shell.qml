@@ -37,12 +37,21 @@ anchors.centerIn:parent
 onClicked: Quickshell.execDetached("nwg-drawer");
 }
 
+
 Button {
 background: Image {
-source: "bluetooth.png"
+source: "Parlaklık+.png"
 anchors.centerIn:parent
 }
-onClicked: Quickshell.execDetached("blueman-manager");
+onClicked: Quickshell.execDetached("parlaklık+");
+}
+
+Button {
+background: Image {
+source: "Parlaklık-.png"
+anchors.centerIn:parent
+}
+onClicked: Quickshell.execDetached("parlaklık-");
 }
 
 Button {
@@ -55,10 +64,18 @@ onClicked: Quickshell.execDetached("pavucontrol");
 
 Button {
 background: Image {
+source: "bluetooth.png"
+anchors.centerIn:parent
+}
+onClicked: Quickshell.execDetached("blueman-manager");
+}
+
+Button {
+background: Image {
 source: "Ağ.png"
 anchors.centerIn:parent
 }
-onClicked: Quickshell.execDetached("nmrs-gui");
+onClicked: Quickshell.execDetached("connman-gtk");
 }
 
 Button {
